@@ -1,0 +1,4 @@
+connector:
+  package: test
+  version: 0.1.0
+credentials: {}
